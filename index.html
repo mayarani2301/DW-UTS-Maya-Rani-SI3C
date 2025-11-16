@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Semantik</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <header>
+    <h1>ROYAL DASHBOARD</h1>
+    <form>
+      <input type="text" placeholder="Cari Kelas, Dokumen, Aktifitas Dll....">
+    </form>
+  </header>
+
+  <div class="menu">
+    <nav class="dalam">
+      <a href="#" id="light">Home</a>
+      <a href="#"id="light">Mahasiswa</a>
+      <a href="#"id="light">Kelas</a>
+      <a href="#"id="light">Aktifitas</a>
+      <a href="#"id="light">Statistik</a>
+      <a href="#"id="light">Dokumen</a>
+      <a href="#"id="light" class="collor1">Pengaturan</a>
+      <a href="#"id="light" class="collor2">Keluar</a>
+    </nav>
+
+    <main>
+      <!-- Bagian atas disatukan -->
+      <section class="top">
+        <div class="top-left" id="welcometext">
+          <h1>Selamat Datang, Nama Mahasiswa</h1>
+          <h1>Kelas SI-3C</h1>
+          <p>Kamu Memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran</p>
+          <p>Dokumen Yang Ada Pada Aplikasi Ini</p>
+          </div>
+          <div class="top-right"><img src="foto.jpg" alt="foto mahasiswa" class="right"></div>
+      </section>
+
+      <section class="middle">
+        <div class="col">
+          <h3>Statistik Mahasiswa</h3>
+          <img src="Chart.svg" alt="img">
+        </div>
+
+
+        <div class="col">
+          <h3>Progres Kelas</h3>
+          <div class="kelip1"><strong><p>Matakuliah A</p></strong>
+          <p id="tipis">78 Pendaftar</p></div>
+          <div class="kelip1"><strong><p>Matakuliah B</p></strong>
+          <p>40 Pendaftar</p></div>
+          <div class="kelip1"><strong><p>Matakuliah C</p></strong>
+          <p>30 Pendaftar</p></div>
+          <div class="kelip1"><strong><p>Matakuliah D</p></strong>
+          <p>10 Pendaftar</p></div>
+        </div>
+
+
+        <div class="col">
+          <h3>Aktifitas Selanjutnya</h3>
+          <div class="kelip2"><strong><p>Perkuliahan Daring 1</p></strong>
+          <p>Senin, 15 Januari 2025</p></div>
+          <div class="kelip2"><strong><p>Perkuliahan Daring 1</p></strong>
+          <p>Selasa, 15 Februari 2025</p></div>
+          <div class="kelip2"><strong><p>Perkuliahan Daring 1</p></strong>
+          <p>Rabu, 15 Maret 2025</p></div>
+          <div class="kelip2"><strong><p>Perkuliahan Daring 1</p></strong>
+          <p>Kamis, 15 April 2025</p></div>
+        </div>
+      </section>
+
+      <section class="bottom">
+        <h3>Lampiran</h3>
+        <div class="kelip3"><p><strong>Lampiran Dokumen 1 - </strong> Matakuliah A | Tugas Bersama Perkuliahan Daring | <a href="">Lihat Dokumen</a></p></div>
+        <div class="kelip3"><p><strong>Lampiran Dokumen 2 - </strong> Matakuliah B | Tugas Bersama Perkuliahan Daring | <a href="">Lihat Dokumen</a></p></div>
+        <div class="kelip3"><p><strong>Lampiran Dokumen 3 - </strong> Matakuliah C | Tugas Bersama Perkuliahan Daring | <a href="">Lihat Dokumen</a></p></div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
